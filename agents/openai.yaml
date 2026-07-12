@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Review"
+  short_description: "Review Codex skills for design and correctness"
+  default_prompt: "Use $skill-review to audit this skill and recommend prioritized fixes."
